@@ -235,7 +235,8 @@ async function buildGallery(env: Env): Promise<GalleryPiece[]> {
     await env.GALLERY_CACHE.put(LINKS_KEY, JSON.stringify(usedLinks));
   }
 
-  pieces.sort((a, b) => (a.updatedAt < b.updatedAt ? 1 : -1));
+  // Available pieces first, sold ones after; newest first within each group.
+  pieces.sort((a, b) => Number(a.soldOut) - Number(b.soldOut) || (a.updatedAt < b.updatedAt ? 1 : -1));
 
   // Measure photos newest piece first, cover photos before extra ones, so
   // the top of the Shop page is laid out first.

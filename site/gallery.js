@@ -170,6 +170,9 @@ async function renderGallery(containerId, collection) {
     return;
   }
 
+  // Available pieces first, sold ones after (stable: newest-first within each).
+  pieces = pieces.map((p, i) => [p, i]).sort((a, b) => (!!a[0].soldOut - !!b[0].soldOut) || a[1] - b[1]).map(x => x[0]);
+
   el._pieces = pieces;
   layoutGallery(el);
   if (!el._relayout) {
