@@ -229,7 +229,21 @@ async function renderProduct(containerId) {
   // Draw straight away from the list page's data when we have it, then
   // redraw only if the live API says something changed (e.g. it just sold).
   const remembered = rememberedPiece(id);
-  if (remembered) drawProduct(el, remembered);
+  // One view per page load, however many times the piece is redrawn.
+  let counted = false;
+  const countView = (p) => {
+    if (!counted && window.fcCount) { counted = true; window.fcCount('view', p.id); }
+  };
+  // One listener on the container covers both Buy buttons and survives redraws.
+  // 'auxclick' catches opening the link in a new tab with the middle button.
+  const countClick = (e) => {
+    const link = e.target.closest && e.target.closest('.product-buy');
+    if (!link || !window.fcCount || (e.type === 'auxclick' && e.button !== 1)) return;
+    window.fcCount(link.getAttribute('href') === 'contact.html' ? 'ask' : 'buy', id);
+  };
+  el.addEventListener('click', countClick);
+  el.addEventListener('auxclick', countClick);
+  if (remembered) { drawProduct(el, remembered); countView(remembered); }
   let piece = null;
   try {
     const res = await fetch('/api/gallery?id=' + encodeURIComponent(id || ''));
@@ -245,6 +259,7 @@ async function renderProduct(containerId) {
   }
   rememberPieces([piece]);
   drawProduct(el, piece);
+  countView(piece);
 }
 
 const PRODUCT_WIDTHS = [500, 800, 1200];

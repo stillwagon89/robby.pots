@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Piece stats — Flaming Clay</title>
+  <style>
+    :root { --bg:#fcfcfb; --ink:#0b0b0b; --sub:#52514e; --line:#e4e3df; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#1a1a19; --ink:#fff; --sub:#c3c2b7; --line:#383835; } }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, sans-serif; }
+    main { max-width:900px; margin:auto; padding:24px 16px 60px; }
+    input, select, button { font:inherit; padding:8px 12px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--ink); }
+    form { display:flex; flex-wrap:wrap; gap:8px; }
+    .scroll { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; margin-top:8px; font-size:14px; }
+    th, td { text-align:right; padding:6px 8px; border-bottom:1px solid var(--line); }
+    th:first-child, td:first-child { text-align:left; }
+    .sub { color:var(--sub); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Which pieces people look at</h1>
+  <form id="form">
+    <input id="key" type="password" autocomplete="current-password" placeholder="Stats password" aria-label="Stats password" required>
+    <select id="days" aria-label="Time range">
+      <option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last year</option>
+    </select>
+    <button>Show</button>
+  </form>
+  <p id="msg" class="sub" role="status"></p>
+  <div id="out"></div>
+  <p class="sub">A view is one opening of a piece's page. A Buy click means someone opened checkout, not that they paid; check Square for sales.
+  "Arrived from" is how that visit first reached your site, and some apps hide it, so they show as direct.
+  To leave out your own visits, open <a href="gallery.html?fc-ignore=1">this link</a> once on each phone or computer you use, including inside Instagram's built-in browser.</p>
+</main>
+<script>
+  const NAMES = { instagram:'Instagram', facebook:'Facebook', google:'Google', other_site:'Other website', direct:'Direct or unknown' };
+  const out = document.getElementById('out');
+  const msg = document.getElementById('msg');
+  function make(tag, text) { const e = document.createElement(tag); if (text != null) e.textContent = text; return e; }
+  function table(title, head, rows) {
+    const wrap = make('div'); wrap.className = 'scroll';
+    const t = make('table'); const hr = t.insertRow();
+    head.forEach(h => hr.appendChild(make('th', h)));
+    rows.forEach(r => { const tr = t.insertRow(); r.forEach(c => tr.appendChild(make('td', c))); });
+    wrap.appendChild(t);
+    out.append(make('h2', title), wrap);
+  }
+  function group(rows, keyOf) {
+    const m = new Map();
+    rows.forEach(r => {
+      const k = keyOf(r);
+      if (!m.has(k)) m.set(k, { view:0, buy:0, ask:0, title:'' });
+      const g = m.get(k); g[r.event] += r.count; if (r.title) g.title = r.title;
+    });
+    return m;
+  }
+  document.getElementById('form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    out.textContent = ''; msg.textContent = 'Loading…';
+    try {
+      const res = await fetch('/api/piece-stats?days=' + document.getElementById('days').value,
+        { headers: { Authorization: 'Bearer ' + document.getElementById('key').value } });
+      const data = await res.json();
+      if (!res.ok) { msg.textContent = data.error || 'Something went wrong.'; return; }
+      msg.textContent = 'Since ' + data.since + ' (Pacific time).';
+      if (!data.rows.length) { msg.textContent += ' Nothing counted yet.'; return; }
+      const cols = g => [g.view, g.buy, g.ask];
+      table('By piece', ['Piece', 'Views', 'Buy clicks', 'Ask clicks', 'Buy per 100 views'],
+        [...group(data.rows, r => r.piece_id)].sort((a, b) => b[1].view - a[1].view || b[1].buy - a[1].buy)
+          .map(([id, g]) => [g.title || id, ...cols(g), g.view ? Math.round(100 * g.buy / g.view) : '—']));
+      table('Arrived from', ['Source', 'Views', 'Buy clicks', 'Ask clicks'],
+        [...group(data.rows, r => r.source)].sort((a, b) => b[1].view - a[1].view).map(([k, g]) => [NAMES[k] || k, ...cols(g)]));
+      table('By day', ['Day', 'Views', 'Buy clicks', 'Ask clicks'],
+        [...group(data.rows, r => r.day)].sort((a, b) => b[0].localeCompare(a[0])).map(([k, g]) => [k, ...cols(g)]));
+    } catch (err) {
+      msg.textContent = "Couldn't load the numbers. Check your connection and try again.";
+    }
+  });
+</script>
+</body>
+</html>
