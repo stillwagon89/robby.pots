@@ -1,6 +1,6 @@
-# Kiln Locator weekly review (2026-11-23)
+# Kiln Locator weekly review (2026-12-01)
 
-_41 more items belong to places you have not approved yet; they appear when you review that place (REVIEW-STATUS.md)._
+_44 more items belong to places you have not approved yet; they appear when you review that place (REVIEW-STATUS.md)._
 
 14 items to review. Reply with the numbers to **reject** (and why) or **fix**. Everything else gets approved.
 
@@ -62,9 +62,11 @@ _41 more items belong to places you have not approved yet; they appear when you 
    Source: https://www.woodstockguild.org/ceramics/#:~:text=All%20work%20will%20be,in%20a%20reduction%20atmosphere.
 
 **Websites that refused our crawler** (links stay up; worth a quick check in your browser):
+- Radius Community Art Studio: https://radiusstudio.org/ (answered 403)
 - Sitka Center for Art and Ecology: https://www.sitkacenter.org/ (answered 403)
 - Anderson Ranch Arts Center: https://www.andersonranch.org/ (answered 403)
 - Arrowmont School of Arts and Crafts: https://www.arrowmont.org/ (answered 403)
+- The Contemporary Austin Art School: https://www.thecontemporaryaustin.org/ (answered 403)
 - austin-dougherty-ceramics: https://www.austintexas.gov/node/40102 (answered 404)
 - Waterville Creates: https://www.watervillecreates.org/ (answered 403)
 - John C. Campbell Folk School: https://www.folkschool.org/ (answered 403)
@@ -72,7 +74,6 @@ _41 more items belong to places you have not approved yet; they appear when you 
 - The Art League: https://www.theartleague.org/ (answered 403)
 - Community Creative Center: https://communitycreativecenter.coursestorm.com/course/raku-fast-fire-techniques1 (answered 404)
 - New Mexico Clay: https://nmclay.com/ (answered 403)
-- Wood Song Pottery: https://ncclayclub.blogspot.com/ (answered 429)
 - Middlebury Studio School: https://middleburystudioschool.corsizio.com/ (answered 0)
 - al: https://www.al.com/ (answered 403)
 - Cub Creek Foundation: https://valynchburgweb.myvscloud.com/ (answered 403)
@@ -96,7 +97,6 @@ _41 more items belong to places you have not approved yet; they appear when you 
 - Glen Arbor Arts Center: https://glenarborart.org/ (answered 403)
 - KC Clay Guild: https://kcclayguild.wildapricot.org/ (answered 404)
 - Juliet Bravo Pottery LLC: https://julietbravopottery.com/ (answered 404)
-- MonDak Heritage Center: https://www.roundupweb.com/ (answered 403)
 - Delores Pottery & Studios: https://site.corsizio.com/ (answered 0)
 - exploreasheville: https://www.exploreasheville.com/ (answered 403)
 - Bone Creek Museum of Agrarian Art: https://bonecreek.org/ (answered 403)
@@ -119,20 +119,13 @@ _41 more items belong to places you have not approved yet; they appear when you 
 
 **Websites not loading** (links hidden on the site until they're back):
 - Naked Lady Kiln (Fred Olsen): https://olsenkilns.com
-- Mike Weber Clay (anagama): http://weberwoodfire.com/
-- Main Line Art Center: https://mainlineart.org/
 - Clay By The Bay: https://www.claybythebaysf.com/
-- American Museum of Ceramic Art (AMOCA): https://www.amoca.org/
-- Atlantic Beach Arts Market: https://atlanticbeachartsmarket.com/
-- House of Clay: https://www.houseofclaykc.com/
 - Sam Taylor: https://www.dogbarpottery.com/
+- VisArts: https://www.visartscenter.org/
 - Rising Sun Pottery: https://www.risingsunpottery.com/
 - msu-lifelong-learning-institute: https://www.misu.nodak.edu/
-- Woodstock Byrdcliffe Guild: https://www.woodstockguild.org/
 - tomradca: https://www.tomradca.com/
-- Willamette Art Center: https://www.willametteartcenter.com/
 - The Tilted Kiln: https://tiltedkilnpottery.com/
-- Laramie County Community College: https://lccc.coursestorm.com/
 
 **Newsletters from senders I can't match to a kiln** (tell me which place each belongs to):
 - robert.stillwagon@gmail.com: "test" (2026-10-05)
@@ -145,6 +138,7 @@ _41 more items belong to places you have not approved yet; they appear when you 
 - info@vergecontemporary.ccsend.com: "What's Next At Verge?" (2026-11-17)
 - info@vergecontemporary.ccsend.com: "Give the Gift of Art" (2026-11-20)
 - cobbartandecology.gmail.com@tozrkq.sqspmail.com: "CMAEP Holiday Pot Drop" (2026-11-23)
+- info@vergecontemporary.ccsend.com: "What's Next At Verge?" (2026-11-24)
 
 **Possible missed listings** (their page mentions dates but nothing was recorded; worth a look):
 - Oxcombe Pottery: All pages are from Oxcombe Pottery's UK website (Lincolnshire). The prompt specifies extracting firing opportunities in the United States for studio potters. These pages are based in the United Kingdom and are therefore 
