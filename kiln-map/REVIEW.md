@@ -1,4 +1,4 @@
-# Kiln Locator weekly review (2026-12-15)
+# Kiln Locator weekly review (2026-12-21)
 
 _44 more items belong to places you have not approved yet; they appear when you review that place (REVIEW-STATUS.md)._
 
@@ -87,7 +87,6 @@ _44 more items belong to places you have not approved yet; they appear when you 
 - ballingerpublishing: https://ballingerpublishing.com/ (answered 403)
 - Amana Colonies: https://amanacolonies.com/ (answered 403)
 - Paul Koch: https://www.unleashcb.com/ (answered 403)
-- ArtHaus: https://arthausdecorah.org/ (answered 403)
 - Shady Grove Pottery: https://potsychaeli.wixsite.com/ (answered 404)
 - Art Source Gallery: https://www.artsourcegallery.com/ (answered 403)
 - omniform1: https://omniform1.com/ (answered 404)
@@ -130,6 +129,7 @@ _44 more items belong to places you have not approved yet; they appear when you 
 - Roadrunner Ceramics: https://roadrunnerceramics.com/
 - Clay By The Bay: https://www.claybythebaysf.com/
 - JTown Clay (Higher Fire): https://higherfirestudios.com/
+- Lakeside Pottery: https://lakesidepottery.com/
 - Eat Your Yard Jax: https://visitfloridafarms.org/
 - LeMoyne Arts at Studios of LeMoyne: https://tallahasseearts.org/
 - Fire Arts, Inc.: https://fireartsinc.com/
@@ -162,6 +162,7 @@ _44 more items belong to places you have not approved yet; they appear when you 
 - cobbartandecology.gmail.com@tozrkq.sqspmail.com: "Spring 2027 Workshop Preview" (2026-12-08)
 - info@vergecontemporary.ccsend.com: "What's Next At Verge?" (2026-12-08)
 - cobbartandecology.gmail.com@tozrkq.sqspmail.com: "Spring 2027 workshops now live!" (2026-12-13)
+- info@vergecontemporary.ccsend.com: "What's Next At Verge?" (2026-12-15)
 
 **Possible missed listings** (their page mentions dates but nothing was recorded; worth a look):
 - Oxcombe Pottery: All pages are from Oxcombe Pottery's UK website (Lincolnshire). The prompt specifies extracting firing opportunities in the United States for studio potters. These pages are based in the United Kingdom and are therefore 
@@ -171,59 +172,59 @@ _44 more items belong to places you have not approved yet; they appear when you 
 - Third Branch Pottery: The pages describe Third Branch Pottery Supply's wheel-throwing classes and a Date Night Pottery event on October 23, 2026. However, none of the class or event descriptions mention firing in a kiln, pit, or atmospheric f
 
 **Instagram problems:**
-- The Kiln Studio & Gallery: Instagram @thekilnstudio: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 03:47:04 PST.
-- Cobb Mountain Art & Ecology Project: Instagram @cobbartandecology: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 03:50:22 PST.
-- Laney College Ceramics: Instagram @laneycollege: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 03:50:42 PST.
-- Sonoma Community Center: Instagram @sonomacommunitycenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 03:50:54 PST.
-- Oribe Firing Center (with Uncle Paul's Ceramics): Instagram @unclepaulsceramics: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 03:51:03 PST.
-- Idyllwild Arts (Hot Clay): Instagram @idyllwildarts: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 03:51:26 PST.
-- Verge Center for the Arts: Instagram @vergeart: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 03:51:45 PST.
-- Artillery Ceramics: Instagram @artilleryag: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 03:52:06 PST.
-- Alison Palmer Studio: Instagram @alisonpalmerstudio: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 03:57:10 PST.
-- District Clay Center: Instagram @districtclaycenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 03:58:50 PST.
-- Morean Center for Clay: Instagram @moreanartscenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:00:01 PST.
-- Hambidge Center (anagama): Instagram @hambidgecenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:03:35 PST.
-- Hawaii Potters Guild: Instagram @hawaiipottersguild: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:04:24 PST.
-- Catalyst Arts Collaborative: Instagram @catalystartscollaborative: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:05:30 PST.
-- Lillstreet Art Center: Instagram @lillstreet: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:05:47 PST.
-- Indianapolis Art Center: Instagram @indyartcenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:06:30 PST.
-- Art Center of the Bluegrass: Instagram @artcenterky: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:07:24 PST.
-- Truro Center for the Arts at Castle Hill: Instagram @castlehilltruro: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:08:35 PST.
-- Snow Farm: The New England Craft Program: Instagram @snowfarmcraft: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:08:42 PST.
-- Berkshire Art Center: Instagram @berkshireartcenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:08:50 PST.
-- Baltimore Clayworks: Instagram @baltimoreclayworks: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:12:57 PST.
-- Academy Art Museum: Instagram @academyartmuseum: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:13:09 PST.
-- Watershed Center for the Ceramic Arts: Instagram @watershedceramics: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:13:33 PST.
-- Haystack Mountain School of Crafts: Instagram @haystack_school: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:13:37 PST.
-- Waterville Creates: Instagram @wtvlcreates: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:13:38 PST.
-- Ox-Bow School of Art: Instagram @oxbowschoolofart: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:14:27 PST.
-- Pewabic Pottery: Instagram @pewabic: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:14:35 PST.
-- Northern Clay Center: Instagram @northernclaycenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:15:46 PST.
-- KC Clay Guild: Instagram @kcclayguild: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:16:48 PST.
-- Biloxi Center for Ceramics (Ohr-O'Keefe Museum): Instagram @ohrokeefemuseum: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:17:15 PST.
-- Archie Bray Foundation: Instagram @archie_bray: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:17:34 PST.
-- Penland School of Craft: Instagram @penlandschool: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:18:01 PST.
-- Sawtooth School for Visual Art: Instagram @sawtoothschool: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:18:05 PST.
-- Lux Center for the Arts: Instagram @lux_center: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:19:43 PST.
-- Peters Valley School of Craft: Instagram @petersvalley: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:20:12 PST.
-- 28A Clay: Instagram @28a_clay: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:22:28 PST.
-- Clifton Cultural Arts Center: Instagram @ccaccincinnati: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:24:01 PST.
-- East Creek Art (Oregon Potters Association anagama firings): Instagram @oregonpotters: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:27:21 PST.
-- Elemental Studios: Instagram @elementalstudiospdx: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:27:29 PST.
-- Radius Community Art Studio: Instagram @radiusartstudio: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:27:30 PST.
-- Rogue Valley Pottery Supply: Instagram @rvpotterysupply: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:27:38 PST.
-- Sitka Center for Art and Ecology: Instagram @sitkacenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:27:38 PST.
-- Historic Yellow Springs: Instagram @historicyellowsprings: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:29:09 PST.
-- The Clay Studio: Instagram @theclaystudiophl: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:29:20 PST.
-- Main Line Art Center: Instagram @mainlineartcenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:29:28 PST.
-- Tyler Park Center for the Arts: Instagram @tylerparkarts: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:29:40 PST.
-- The Steel Yard: Instagram @thesteelyard: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:32:08 PST.
-- The Contemporary Austin Art School: Instagram @contemporaryatx: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:33:11 PST.
-- The Craft Guild of Dallas: Instagram @craftguildofdallas: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:33:19 PST.
-- Cub Creek Foundation: Instagram @cubcreekfoundation: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:36:00 PST.
-- VisArts: Instagram @visartsrva: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:36:07 PST.
-- Middlebury Studio School: Instagram @middleburystudioschool: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:37:39 PST.
-- Pottery Northwest: Instagram @potterynorthwest: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:38:19 PST.
-- Norris Art Studio & Gallery: Instagram @norrisarts: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:38:36 PST.
-- Adamah Art Studio: Instagram @adamahartsstudio: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Tuesday, 15-Dec-26 04:40:59 PST.
+- The Kiln Studio & Gallery: Instagram @thekilnstudio: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:18:46 PST.
+- Cobb Mountain Art & Ecology Project: Instagram @cobbartandecology: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:22:04 PST.
+- Laney College Ceramics: Instagram @laneycollege: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:22:24 PST.
+- Sonoma Community Center: Instagram @sonomacommunitycenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:22:41 PST.
+- Oribe Firing Center (with Uncle Paul's Ceramics): Instagram @unclepaulsceramics: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:22:49 PST.
+- Idyllwild Arts (Hot Clay): Instagram @idyllwildarts: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:23:23 PST.
+- Verge Center for the Arts: Instagram @vergeart: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:23:42 PST.
+- Artillery Ceramics: Instagram @artilleryag: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:23:58 PST.
+- Alison Palmer Studio: Instagram @alisonpalmerstudio: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:29:14 PST.
+- District Clay Center: Instagram @districtclaycenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:31:13 PST.
+- Morean Center for Clay: Instagram @moreanartscenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:32:51 PST.
+- Hambidge Center (anagama): Instagram @hambidgecenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:36:18 PST.
+- Hawaii Potters Guild: Instagram @hawaiipottersguild: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:37:09 PST.
+- Catalyst Arts Collaborative: Instagram @catalystartscollaborative: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:38:18 PST.
+- Lillstreet Art Center: Instagram @lillstreet: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:38:35 PST.
+- Indianapolis Art Center: Instagram @indyartcenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:39:20 PST.
+- Art Center of the Bluegrass: Instagram @artcenterky: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:40:16 PST.
+- Truro Center for the Arts at Castle Hill: Instagram @castlehilltruro: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:41:28 PST.
+- Snow Farm: The New England Craft Program: Instagram @snowfarmcraft: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:41:35 PST.
+- Berkshire Art Center: Instagram @berkshireartcenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:41:43 PST.
+- Baltimore Clayworks: Instagram @baltimoreclayworks: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:46:46 PST.
+- Academy Art Museum: Instagram @academyartmuseum: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:46:58 PST.
+- Watershed Center for the Ceramic Arts: Instagram @watershedceramics: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:47:23 PST.
+- Haystack Mountain School of Crafts: Instagram @haystack_school: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:47:26 PST.
+- Waterville Creates: Instagram @wtvlcreates: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:47:26 PST.
+- Ox-Bow School of Art: Instagram @oxbowschoolofart: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:48:15 PST.
+- Pewabic Pottery: Instagram @pewabic: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:48:23 PST.
+- Northern Clay Center: Instagram @northernclaycenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:49:44 PST.
+- KC Clay Guild: Instagram @kcclayguild: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:50:48 PST.
+- Biloxi Center for Ceramics (Ohr-O'Keefe Museum): Instagram @ohrokeefemuseum: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:51:14 PST.
+- Archie Bray Foundation: Instagram @archie_bray: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:51:41 PST.
+- Penland School of Craft: Instagram @penlandschool: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:52:07 PST.
+- Sawtooth School for Visual Art: Instagram @sawtoothschool: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:52:12 PST.
+- Lux Center for the Arts: Instagram @lux_center: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:53:46 PST.
+- Peters Valley School of Craft: Instagram @petersvalley: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:54:18 PST.
+- 28A Clay: Instagram @28a_clay: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:56:33 PST.
+- Clifton Cultural Arts Center: Instagram @ccaccincinnati: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 14:58:07 PST.
+- East Creek Art (Oregon Potters Association anagama firings): Instagram @oregonpotters: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:01:33 PST.
+- Elemental Studios: Instagram @elementalstudiospdx: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:01:41 PST.
+- Radius Community Art Studio: Instagram @radiusartstudio: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:01:42 PST.
+- Rogue Valley Pottery Supply: Instagram @rvpotterysupply: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:01:50 PST.
+- Sitka Center for Art and Ecology: Instagram @sitkacenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:01:50 PST.
+- Historic Yellow Springs: Instagram @historicyellowsprings: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:03:23 PST.
+- The Clay Studio: Instagram @theclaystudiophl: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:03:35 PST.
+- Main Line Art Center: Instagram @mainlineartcenter: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:03:44 PST.
+- Tyler Park Center for the Arts: Instagram @tylerparkarts: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:04:05 PST.
+- The Steel Yard: Instagram @thesteelyard: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:06:41 PST.
+- The Contemporary Austin Art School: Instagram @contemporaryatx: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:07:43 PST.
+- The Craft Guild of Dallas: Instagram @craftguildofdallas: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:07:51 PST.
+- Cub Creek Foundation: Instagram @cubcreekfoundation: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:10:35 PST.
+- VisArts: Instagram @visartsrva: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:10:43 PST.
+- Middlebury Studio School: Instagram @middleburystudioschool: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:12:20 PST.
+- Pottery Northwest: Instagram @potterynorthwest: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:13:00 PST.
+- Norris Art Studio & Gallery: Instagram @norrisarts: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:13:20 PST.
+- Adamah Art Studio: Instagram @adamahartsstudio: Error validating access token: Session has expired on Thursday, 03-Dec-26 21:43:36 PST. The current time is Monday, 21-Dec-26 15:15:34 PST.
 
