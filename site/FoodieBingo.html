@@ -20,7 +20,7 @@ button{font-weight:700;background:#151015;color:#fffdf6;cursor:pointer}button:di
 <button id="open">Open</button><p id="msg" role="status"></p></form>
 <noscript>This page needs JavaScript.</noscript>
 <script>{
-const V={"salt":"YR78Ih+pacIXhvR0h2fRNg==","iterations":600000,"check":"Q1SuysLYUBAHQXLxPuSW1gT+xmvalVT8W+DDM7nX","files":{"shell":"/assets/foodie-bingo/6bb1b234ca5b1a34.bin","card":"/assets/foodie-bingo/d41648ca387a2f46.bin","design":"/assets/foodie-bingo/1d04684b52608ce5.bin"}},SAVED='foodie-bingo-key';
+const V={"salt":"6oNTtzv3ylHJEsstP5q8tw==","iterations":600000,"check":"xnb4B2XQI+f0EVNXs/TH8fTsiQVULlDv64WHqNNK","files":{"shell":"/assets/foodie-bingo/9d7a0bcdfa3ffc08.bin","card":"/assets/foodie-bingo/17345a678a091312.bin","design":"/assets/foodie-bingo/d9d2156cd5d04c38.bin"}},SAVED='foodie-bingo-key';
 const $=i=>document.getElementById(i),un=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const keyFrom=raw=>crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
 const open=(key,b)=>crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},key,b.slice(12));

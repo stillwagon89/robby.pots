@@ -25,8 +25,9 @@ const swap = (text, from, to) => {
 };
 
 const code = read('passcode.txt').toLowerCase().replace(/[^a-z0-9]/g, '');
-// The encrypted files are public, so guesses are unlimited: insist on length.
-if (code.length < 12) throw Error('Passcode needs at least 12 letters and numbers.');
+// The encrypted files are public, so guesses are unlimited. A short passcode
+// keeps out casual visitors only.
+if (!code) throw Error('passcode.txt is empty.');
 
 const iterations = 600000;
 const salt = wc.getRandomValues(new Uint8Array(16));
