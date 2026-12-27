@@ -18,3 +18,10 @@
 
 /piece-count.js
   Cache-Control: public, max-age=0, must-revalidate
+
+# Private preview: keep it out of search engines.
+/FoodieBingo
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: private, no-store
+/assets/foodie-bingo/*
+  X-Robots-Tag: noindex, nofollow, noarchive
